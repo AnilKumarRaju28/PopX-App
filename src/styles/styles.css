@@ -1,0 +1,319 @@
+/* ─── Phone Frame ─── */
+.phone-frame {
+  width: 390px;
+  min-height: 700px;
+  background: #f7f6fb;
+  border-radius: 32px;
+  box-shadow: 0 32px 80px rgba(80, 60, 180, 0.18), 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Welcome Screen ─── */
+.welcome-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 48px 32px 52px;
+  min-height: 700px;
+  background: linear-gradient(160deg, #f7f6fb 60%, #ede9f8 100%);
+}
+
+.welcome-screen h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1633;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.welcome-screen p {
+  font-size: 14px;
+  color: #7e7a9a;
+  line-height: 1.6;
+  margin-bottom: 36px;
+}
+
+/* ─── Buttons ─── */
+.btn-primary {
+  width: 100%;
+  padding: 16px;
+  background: #6c5ce7;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Sora', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 14px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-primary:hover {
+  background: #5a4bd1;
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  width: 100%;
+  padding: 16px;
+  background: #ddd9f5;
+  color: #6c5ce7;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Sora', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #ccc8ef;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 16px;
+  background: #b8b0e8;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Sora', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.btn-login.active {
+  background: #6c5ce7;
+}
+
+.btn-login.active:hover {
+  background: #5a4bd1;
+}
+
+/* ─── Auth Screens ─── */
+.auth-screen {
+  min-height: 700px;
+  padding: 52px 32px 40px;
+  background: #f7f6fb;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-screen::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(108, 92, 231, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.auth-screen h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1633;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.auth-screen .subtitle {
+  font-size: 13px;
+  color: #9e9ab8;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.back-link {
+  font-size: 13px;
+  color: #9e9ab8;
+  cursor: pointer;
+  margin-bottom: 28px;
+  display: inline-block;
+}
+
+.back-link:hover {
+  color: #6c5ce7;
+}
+
+/* ─── Form Fields ─── */
+.field-group {
+  margin-bottom: 20px;
+}
+
+.field-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6c5ce7;
+  margin-bottom: 6px;
+  display: block;
+  letter-spacing: 0.02em;
+}
+
+.field-label span {
+  color: #e74c3c;
+}
+
+.field-input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1.5px solid #ddd9f5;
+  border-radius: 8px;
+  font-family: 'Sora', sans-serif;
+  font-size: 13.5px;
+  color: #1a1633;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.field-input::placeholder {
+  color: #bbb8d0;
+}
+
+.field-input:focus {
+  border-color: #6c5ce7;
+}
+
+/* ─── Radio Group ─── */
+.radio-group {
+  display: flex;
+  gap: 28px;
+  margin-top: 8px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #1a1633;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.radio-label input[type="radio"] {
+  accent-color: #6c5ce7;
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+/* ─── Account Screen ─── */
+.account-screen {
+  min-height: 700px;
+  background: #f7f6fb;
+  display: flex;
+  flex-direction: column;
+}
+
+.account-header {
+  padding: 44px 28px 22px;
+  border-bottom: 1px solid #eae7f8;
+}
+
+.account-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1633;
+  margin-bottom: 28px;
+}
+
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ddd9f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #6c5ce7;
+  font-weight: 700;
+}
+
+.camera-btn {
+  position: absolute;
+  bottom: -2px;
+  right: -4px;
+  width: 24px;
+  height: 24px;
+  background: #6c5ce7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 2px solid #f7f6fb;
+}
+
+.camera-btn svg {
+  width: 12px;
+  height: 12px;
+  fill: #fff;
+}
+
+.profile-info h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1633;
+}
+
+.profile-info p {
+  font-size: 13px;
+  color: #9e9ab8;
+  margin-top: 3px;
+}
+
+.account-bio {
+  padding: 24px 28px;
+  font-size: 13.5px;
+  color: #4a4569;
+  line-height: 1.7;
+}
+
+.logout-btn {
+  margin: auto 28px 32px;
+  padding: 14px;
+  background: transparent;
+  border: 1.5px solid #e0ddf5;
+  border-radius: 10px;
+  color: #9e9ab8;
+  font-family: 'Sora', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  border-color: #6c5ce7;
+  color: #6c5ce7;
+}
